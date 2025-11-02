@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>قوتكِ في وعيكِ - التوعية باكتئاب ما بعد الولادة</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background: #f5f5f5;
+            padding: 40px 20px;
+            line-height: 1.8;
+        }
+
+        .brochure-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .brochure {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            min-height: 800px;
+        }
+
+        .panel {
+            padding: 50px 40px;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+        }
+
+        /* الألوان الباستيل الهادئة */
+        .panel-1 {
+            background: linear-gradient(135deg, #fce4ec 0%, #f8bbd0 100%);
+        }
+
+        .panel-2 {
+            background: #ffffff;
+            border-left: 1px solid #f0f0f0;
+            border-right: 1px solid #f0f0f0;
+        }
+
+        .panel-3 {
+            background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+        }
+
+        /* العنوان الرئيسي */
+        .main-title {
+            font-size: 20pt;
+            font-weight: 800;
+            color: #c2185b;
+            text-align: center;
+            margin-bottom: 15px;
+            line-height: 1.4;
+        }
+
+        .main-subtitle {
+            font-size: 14pt;
+            font-weight: 500;
+            color: #880e4f;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        /* العناوين الفرعية */
+        .section-title {
+            font-size: 14pt;
+            font-weight: 700;
+            color: #c2185b;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .icon {
+            font-size: 16pt;
+        }
+
+        /* النص الأساسي */
+        .content-text {
+            font-size: 11pt;
+            font-weight: 400;
+            color: #424242;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        /* القوائم */
+        .list {
+            margin: 15px 0;
+            padding-right: 0;
+        }
+
+        .list-item {
+            font-size: 11pt;
+            font-weight: 400;
+            color: #424242;
+            margin-bottom: 12px;
+            padding-right: 20px;
+            position: relative;
+            line-height: 1.6;
+        }
+
+        .list-item::before {
+            content: "•";
+            position: absolute;
+            right: 0;
+            color: #ec407a;
+            font-weight: 700;
+            font-size: 14pt;
+        }
+
+        /* صندوق النصيحة */
+        .advice-box {
+            background: #fff3e0;
+            border-right: 4px solid #ff9800;
+            padding: 20px;
+            margin-top: auto;
+            border-radius: 8px;
+        }
+
+        .advice-title {
+            font-size: 12pt;
+            font-weight: 700;
+            color: #e65100;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .advice-text {
+            font-size: 12pt;
+            font-weight: 400;
+            color: #424242;
+            line-height: 1.7;
+        }
+
+        /* الزخرفة البسيطة */
+        .decorative-element {
+            position: absolute;
+            opacity: 0.1;
+            font-size: 120pt;
+            color: #ec407a;
+            z-index: 0;
+        }
+
+        .decorative-top-right {
+            top: -30px;
+            left: -30px;
+        }
+
+        .decorative-bottom-left {
+            bottom: -30px;
+            right: -30px;
+        }
+
+        /* التأكد من أن المحتوى فوق الزخرفة */
+        .panel > * {
+            position: relative;
+            z-index: 1;
+        }
+
+        /* للطباعة */
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+
+            .brochure-container {
+                box-shadow: none;
+                max-width: 100%;
+            }
+
+            .brochure {
+                min-height: auto;
+            }
+
+            .panel {
+                break-inside: avoid;
+            }
+        }
+
+        /* للشاشات الصغيرة */
+        @media (max-width: 900px) {
+            .brochure {
+                grid-template-columns: 1fr;
+            }
+
+            .panel {
+                border-left: none !important;
+                border-right: none !important;
+                border-bottom: 1px solid #f0f0f0;
+            }
+
+            .panel:last-child {
+                border-bottom: none;
+            }
+        }
+
+        /* مساحات بيضاء واسعة */
+        .spacer {
+            height: 25px;
+        }
+
+        .spacer-small {
+            height: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="brochure-container">
+        <div class="brochure">
+            <!-- اللوحة الأولى (اليسار عند الطي) -->
+            <div class="panel panel-1">
+                <div class="decorative-element decorative-top-right">🌸</div>
+                
+                <div class="main-title">
+                    💕 قوتكِ في وعيكِ
+                </div>
+                <div class="main-subtitle">
+                    معًا نتغلب على اكتئاب ما بعد الولادة
+                </div>
+
+                <div class="spacer"></div>
+
+                <div class="section-title">
+                    <span class="icon">🌸</span>
+                    <span>ما هو الاكتئاب بعد الولادة؟</span>
+                </div>
+                <p class="content-text">
+                    هو اضطراب نفسي قد يصيب الأم بعد الولادة، يسبّب حزنًا وقلقًا وتعبًا، ويجعل العناية بالنفس أو الطفل صعبة. يبدأ غالبًا خلال الأسابيع الأولى بعد الولادة.
+                </p>
+
+                <div class="spacer"></div>
+
+                <div class="section-title">
+                    <span class="icon">⚠️</span>
+                    <span>الأسباب</span>
+                </div>
+                <ul class="list">
+                    <li class="list-item">تغيّرات هرمونية بعد الولادة</li>
+                    <li class="list-item">قلة النوم والإرهاق الجسدي</li>
+                    <li class="list-item">الشعور بالمسؤولية الزائدة</li>
+                    <li class="list-item">نقص الدعم من الزوج أو العائلة</li>
+                    <li class="list-item">تاريخ سابق من القلق أو الاكتئاب</li>
+                </ul>
+            </div>
+
+            <!-- اللوحة الثانية (الوسط) -->
+            <div class="panel panel-2">
+                <div class="section-title">
+                    <span class="icon">🧠</span>
+                    <span>الأعراض</span>
+                </div>
+                <ul class="list">
+                    <li class="list-item">حزن وبكاء متكرّر بدون سبب</li>
+                    <li class="list-item">فقدان الاهتمام بما كان ممتعًا</li>
+                    <li class="list-item">صعوبة في التركيز أو اتخاذ القرار</li>
+                    <li class="list-item">اضطرابات في النوم أو الشهية</li>
+                    <li class="list-item">الشعور بالذنب أو بعدم الكفاءة كأمّ</li>
+                    <li class="list-item">في الحالات الشديدة: أفكار سلبية عن النفس أو الطفل</li>
+                </ul>
+
+                <div class="spacer"></div>
+
+                <div class="section-title">
+                    <span class="icon">❤️</span>
+                    <span>العلاج والدعم</span>
+                </div>
+                <ul class="list">
+                    <li class="list-item">التحدث مع العائلة أو الأصدقاء</li>
+                    <li class="list-item">جلسات علاج نفسي مع مختص</li>
+                    <li class="list-item">أدوية مضادة للاكتئاب بإشراف الطبيب</li>
+                    <li class="list-item">راحة، تغذية جيدة، نشاط بدني خفيف</li>
+                    <li class="list-item">مجموعات دعم لأمهات مررن بنفس التجربة</li>
+                </ul>
+            </div>
+
+            <!-- اللوحة الثالثة (اليمين عند الطي) -->
+            <div class="panel panel-3">
+                <div class="decorative-element decorative-bottom-left">🌷</div>
+                
+                <div class="section-title">
+                    <span class="icon">👩‍⚕️</span>
+                    <span>دور الممرضة</span>
+                </div>
+                <ul class="list">
+                    <li class="list-item">ملاحظة العلامات المبكرة</li>
+                    <li class="list-item">تقديم الدعم النفسي والاستماع دون حكم</li>
+                    <li class="list-item">توعية العائلة بأهمية المساندة</li>
+                    <li class="list-item">تحويل الحالة للطبيب المختص عند الحاجة</li>
+                </ul>
+
+                <div class="spacer"></div>
+
+                <div class="advice-box">
+                    <div class="advice-title">
+                        <span class="icon">🌷</span>
+                        <span>نصيحة من ممرضتك</span>
+                    </div>
+                    <p class="advice-text">
+                        أنتِ قوية، ووعيكِ هو طريقكِ للتعافي. لا تترددي في طلب المساعدة، فالصحة النفسية جزء من أمومتكِ. 💕
+                    </p>
+                </div>
+
+                <div class="spacer"></div>
+
+                <div style="text-align: center; margin-top: auto;">
+                    <p style="font-size: 10pt; color: #757575; line-height: 1.6;">
+                        <strong>تذكري:</strong><br>
+                        اكتئاب ما بعد الولادة حالة طبية قابلة للعلاج.<br>
+                        طلب المساعدة علامة قوة وليس ضعف.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div style="text-align: center; margin-top: 30px; padding: 20px; color: #757575; font-size: 10pt;">
+        <p>للطباعة: اضغط Ctrl+P (Windows) أو Cmd+P (Mac)</p>
+        <p style="margin-top: 10px;">تم التصميم بعناية لتوعية الأمهات ودعمهن في رحلة الأمومة 🌸</p>
+    </div>
+</body>
+</html>
